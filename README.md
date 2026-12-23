@@ -10,6 +10,19 @@ PackageLens 可以搜索、复制和导出 Android 应用包名，查看启动�
 - 查看、复制和导出不需要 Shizuku。需要停用或恢复应用时，可按 [Shizuku 指南](https://shizuku.rikka.app/zh-hans/guide/setup/) 使用无线调试或 USB 调试启动 Shizuku 13+，再在 PackageLens 内授权。
 - 停用可能中断通知和后台任务。请勿停用不熟悉的系统组件。卸载或清除数据前先通过「冻结记录」恢复所需应用。默认未启用和按需启用的应用不会被批量解冻。
 
+## 离线搜索
+
+从 v2.4.0 起，直接在搜索框输入应用名称、全拼、拼音首字母或包名，无需切换模式。例如查找「微信」时可以这样输入。
+
+| 搜索方式 | 完整输入 | 部分输入 |
+| --- | --- | --- |
+| 中文名称 | `微信` | `微` |
+| 全拼 | `weixin` | `xin` |
+| 首字母 | `wx` | `w` |
+| 包名 | `com.tencent.mm` | `tencent.m` |
+
+英文不区分大小写，支持连续片段匹配。拼音索引在手机上生成，搜索无需联网或授权 Shizuku。各分类分别显示匹配数量，切换分类会保留批量选择。应用更名后可点「刷新」更新索引。部分生僻字和多音字的读音可能有偏差，遇到这种情况可用原名或包名搜索。
+
 ## 冻结规则
 
 从 2.3.0 起，单个和批量操作使用相同的规则。可在「设置 → 冻结规则与保护名单」查看本机的保护项目和原因。
@@ -30,4 +43,4 @@ PackageLens 可以搜索、复制和导出 Android 应用包名，查看启动�
 
 © 2026 qinyun (@zhikanyeye). All rights reserved.
 
-PackageLens 为闭源软件。本仓库仅用于发布安装包、使用说明和问题反馈。GitHub 自动生成的 Source code 压缩包仅含本仓库的公开资料。第三方组件遵循各自许可，详见 [Shizuku API 许可](SHIZUKU-LICENSE.txt)。
+PackageLens 为闭源软件。本仓库仅用于发布安装包、使用说明和问题反馈。GitHub 自动生成的 Source code 压缩包仅含本仓库的公开资料。第三方组件遵循各自许可，详见 [Shizuku API 许可](SHIZUKU-LICENSE.txt) 和 [ICU 拼音数据许可](ICU-LICENSE.txt)。
